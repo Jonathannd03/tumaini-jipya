@@ -1,0 +1,30 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Marquee Hero",
+  "theme": "brand",
+  "axes": "light/geometric-sans/chromatic-teal",
+  "hero": "Ledge",
+  "nav": "edge-aligned",
+  "footer": "statement",
+  "imagery": "photographs, the user 1 (Goma project), natural",
+  "photos": [],
+  "entry": "donate and join",
+  "fingerprint": "ledge-photo/split-well/three-ruled/goal-rows/statement-quote/index/close",
+  "sections": [
+   "hero",
+   "split-well",
+   "grid-ruled",
+   "rows",
+   "statement",
+   "index",
+   "close"
+  ],
+  "signature": "the Goma photograph as the field the headline rests under",
+  "waived": [],
+  "prompt": "humanitarian non-profit association in Duisburg: aid, climate, education; donate and become a member",
+  "date": "2026-12-20"
+ }
+]
