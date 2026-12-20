@@ -41,14 +41,14 @@ export default {
     },
     missionIntro: {
       badge: 'Our Mission',
-      title: 'Three ways to create hope',
+      title: 'Our three areas of work',
       description: 'Whether emergency relief, climate protection, or education: every project is built together with the people on the ground.'
     },
     story: {
       badge: 'Why Tumaini Jipya?',
       title: 'Hope that starts in Duisburg',
       p1: 'Tumaini Jipya means "new hope" in Swahili. Our association was founded in Duisburg by people who know from their own experience what crisis, flight, and starting over mean.',
-      p2: 'This understanding shapes our work. We listen before we act, and we develop every project side by side with the people on the ground.',
+      p2: 'That is why we listen before we act, and plan every project together with the people on the ground.',
       quote: 'We don\'t help out of pity, but out of connection. Every project is a piece of shared future.',
       quoteRole: 'Chairman',
       learnMore: 'Read our story'
@@ -67,12 +67,12 @@ export default {
     },
     contactStrip: {
       title: 'Stay in touch with us',
-      description: 'Find out what our projects achieve and join us on the journey. We look forward to hearing from you.',
+      description: 'Questions about our projects, or want to help? Write to us.',
       cta: 'Get in touch'
     },
     finalCta: {
       title: 'Your support makes a difference.',
-      description: 'With your donation or membership, together we create new hope in Duisburg and in crisis regions worldwide.',
+      description: 'Your donation or membership supports our projects in crisis regions and our work in Duisburg.',
       donate: 'Donate now',
       membership: 'Become a member',
       footnote: 'Recognized non-profit. Donations are tax-deductible.'
@@ -124,7 +124,7 @@ export default {
     datenschutz: 'Privacy Policy',
     allRightsReserved: 'All rights reserved',
     nonprofitRecognized: 'Recognized non-profit',
-    missionSummary: 'Together we create new hope: through humanitarian aid, climate protection, and education for people in crisis regions worldwide.',
+    missionSummary: 'Tumaini Jipya e.V. is a non-profit association from Duisburg working on humanitarian aid, climate protection and education in crisis regions.',
     followUs: 'Follow us',
     vereinsregister: {
       title: 'Register of Associations',
@@ -137,14 +137,14 @@ export default {
     title: 'Together for a',
     titleHighlight: 'better future',
     intro1: 'Tumaini Jipya means "New Hope" in Swahili. We are a non-profit organization based in Duisburg, dedicated to humanitarian aid, climate protection, and education.',
-    intro2: 'Our goal is to sustainably support people in crisis regions while raising awareness of global challenges.',
+    intro2: 'We want to support people in crisis regions for the long term and draw attention to their situation here at home.',
     transparency: {
       title: 'Transparency',
-      description: 'We work openly and transparently: every euro counts and is used responsibly.'
+      description: 'We work openly, so you can follow what we do, and we spend every euro with care.'
     },
     sustainability: {
       title: 'Sustainability',
-      description: 'Our projects are designed for long-term impact and promote people\'s self-reliance.'
+      description: 'We plan our projects to last and to help people become self-reliant.'
     },
     tolerance: {
       title: 'Tolerance & Respect',
@@ -172,14 +172,14 @@ export default {
       badge: 'Now active',
       location: 'Goma, Democratic Republic of Congo',
       title: 'Emergency Aid for Refugee Children in Goma: Food & Clothing',
-      intro: 'Thousands of children in the refugee camps around Goma are suffering from extreme hardship. With our first project we secure survival: we fund nutritious food and protective clothing directly on the ground. Every euro helps.',
+      intro: 'Thousands of children in the refugee camps around Goma live in extreme hardship. Our first project funds nutritious food and protective clothing, bought directly on the ground. Every euro helps.',
       problem: {
         title: 'The Problem',
         text: 'The humanitarian situation in and around Goma in eastern DRC is catastrophic. Ongoing conflicts have displaced hundreds of thousands of families. In makeshift camps, children suffer most: severe malnutrition, lack of medical care, and inadequate clothing.'
       },
       who: {
         title: 'Who we help',
-        text: 'Our project is specifically aimed at refugee and displaced children in the camps around Goma. We ensure they receive at least one nutritious meal per day and are protected from illness and weather by clean, sturdy clothing.'
+        text: 'Our project is for refugee and displaced children in the camps around Goma. We ensure they receive at least one nutritious meal per day and are protected from illness and weather by clean, sturdy clothing.'
       },
       approach: {
         title: 'Our Approach',
@@ -209,7 +209,7 @@ export default {
     badge: 'Our Team',
     title: 'The Team of',
     titleHighlight: 'Tumaini Jipya e.V.',
-    description: 'Dedicated people working together for a better future',
+    description: 'Who runs the association and how it is organised',
     board: {
       badge: 'According to § 8 of the association\'s statutes',
       title: 'The Board',
@@ -241,14 +241,14 @@ export default {
       }
     },
     joinTeam: 'Join our team',
-    joinDescription: 'We are looking for dedicated people who want to make a difference with us.',
+    joinDescription: 'We\'re looking for people who want to pitch in.',
     becomeMember: 'Become a member now'
   },
   membership: {
     badge: 'Become part of the community',
     title: 'Membership at',
     titleHighlight: 'Tumaini Jipya e.V.',
-    description: 'Support our mission and become part of a movement for positive change',
+    description: 'As a member, you help carry our work.',
     types: {
       title: 'Types of Membership',
       description: 'Choose the form of membership that suits you best',
@@ -276,7 +276,7 @@ export default {
     },
     process: {
       title: 'Become a Member',
-      description: 'Four simple steps to membership',
+      description: 'Four steps to membership',
       step1: {
         title: 'Submit Application',
         description: 'Written application for admission to the board'
@@ -305,13 +305,13 @@ export default {
     badge: 'Your support counts',
     title: 'Donate to',
     titleHighlight: 'Tumaini Jipya e.V.',
-    description: 'Your donation makes a real difference in people\'s lives',
+    description: 'Your donation helps refugee children in Goma and our next projects.',
     methods: {
       title: 'Donate now',
-      description: 'Choose your preferred payment method: secure, simple, and direct.',
+      description: 'We currently accept donations through betterplace.org. PayPal is coming soon.',
       betterplace: {
         title: 'Donate via betterplace.org',
-        description: 'Germany\'s leading donation platform for non-profit organisations, transparent and free of charge.',
+        description: 'A donation platform for non-profit organisations, free of charge for you.',
         button: 'Donate on betterplace.org',
         badge: 'Now live',
         comingSoon: 'Coming soon'
@@ -329,8 +329,8 @@ export default {
       text: 'Tumaini Jipya e.V. has been officially recognised as a non-profit organisation by Finanzamt Duisburg-Süd (tax number: 109/5841/1420). You will receive your donation receipt directly from betterplace (betterplace.org gGmbH).'
     },
     impact: {
-      title: 'Your Donation Makes a Difference',
-      description: 'Every contribution helps us fulfill our mission',
+      title: 'Where your donation goes',
+      description: 'The money goes into these three areas.',
       humanitarian: 'Food, clothing, and medical care for those in need',
       climate: 'Sustainable projects for a greener future',
       education: 'Educational projects and language support for children'
@@ -344,7 +344,7 @@ export default {
   contact: {
     badge: 'Contact',
     title: 'We look forward to hearing from you',
-    description: 'Do you have questions, suggestions, or would you like to work with us? Don\'t hesitate to contact us.',
+    description: 'Do you have questions, suggestions, or would you like to work with us? Write to us.',
     form: {
       name: 'Name',
       email: 'Email',
@@ -354,7 +354,7 @@ export default {
       privacy: 'I have read the privacy policy and agree to the processing of my data.',
       send: 'Send message',
       sending: 'Sending...',
-      success: 'Thank you! Your message has been successfully sent. We will get back to you soon.',
+      success: 'Thank you, your message has arrived. We\'ll get back to you soon.',
       subjects: {
         select: 'Please select...',
         donation: 'Donation',

@@ -41,14 +41,14 @@ export default {
     },
     missionIntro: {
       badge: 'Unsere Mission',
-      title: 'Drei Wege, Hoffnung zu schaffen',
+      title: 'Unsere drei Arbeitsbereiche',
       description: 'Ob Nothilfe, Klimaschutz oder Bildung: Jedes Projekt entsteht gemeinsam mit den Menschen vor Ort.'
     },
     story: {
       badge: 'Warum Tumaini Jipya?',
       title: 'Hoffnung, die in Duisburg beginnt',
       p1: 'Tumaini Jipya heißt „Neue Hoffnung“ auf Swahili. Unser Verein wurde in Duisburg von Menschen gegründet, die aus eigener Erfahrung wissen, was Krise, Flucht und Neuanfang bedeuten.',
-      p2: 'Dieses Verständnis prägt unsere Arbeit. Wir hören zu, bevor wir handeln, und entwickeln jedes Projekt Seite an Seite mit den Menschen vor Ort.',
+      p2: 'Deshalb hören wir zu, bevor wir handeln, und planen jedes Projekt zusammen mit den Menschen vor Ort.',
       quote: 'Wir helfen nicht aus Mitleid, sondern aus Verbundenheit. Jedes Projekt ist ein Stück gemeinsame Zukunft.',
       quoteRole: '1. Vorsitzender',
       learnMore: 'Unsere Geschichte lesen'
@@ -67,12 +67,12 @@ export default {
     },
     contactStrip: {
       title: 'Bleiben Sie mit uns in Verbindung',
-      description: 'Erfahren Sie, was unsere Projekte bewirken, und begleiten Sie uns auf dem Weg. Wir freuen uns auf Sie.',
+      description: 'Sie haben Fragen zu unseren Projekten oder möchten mithelfen? Schreiben Sie uns.',
       cta: 'Kontakt aufnehmen'
     },
     finalCta: {
       title: 'Ihre Unterstützung kommt an.',
-      description: 'Mit Ihrer Spende oder Mitgliedschaft schaffen wir gemeinsam neue Hoffnung in Duisburg und in Krisenregionen weltweit.',
+      description: 'Mit Ihrer Spende oder Mitgliedschaft unterstützen Sie unsere Projekte in Krisenregionen und unsere Arbeit in Duisburg.',
       donate: 'Jetzt spenden',
       membership: 'Mitglied werden',
       footnote: 'Gemeinnützig anerkannt. Spenden sind steuerlich absetzbar.'
@@ -124,7 +124,7 @@ export default {
     datenschutz: 'Datenschutz',
     allRightsReserved: 'Alle Rechte vorbehalten',
     nonprofitRecognized: 'Gemeinnützig anerkannt',
-    missionSummary: 'Gemeinsam schaffen wir neue Hoffnung: mit humanitärer Hilfe, Klimaschutz und Bildung für Menschen in Krisenregionen weltweit.',
+    missionSummary: 'Tumaini Jipya e.V. ist ein gemeinnütziger Verein aus Duisburg für humanitäre Hilfe, Klimaschutz und Bildung in Krisenregionen.',
     followUs: 'Folgen Sie uns',
     vereinsregister: {
       title: 'Vereinsregister',
@@ -137,14 +137,14 @@ export default {
     title: 'Gemeinsam für eine',
     titleHighlight: 'bessere Zukunft',
     intro1: 'Tumaini Jipya bedeutet "Neue Hoffnung" auf Swahili. Wir sind ein gemeinnütziger Verein mit Sitz in Duisburg, der sich für humanitäre Hilfe, Klimaschutz und Bildung einsetzt.',
-    intro2: 'Unser Ziel ist es, Menschen in Krisenregionen nachhaltig zu unterstützen und gleichzeitig das Bewusstsein für globale Herausforderungen zu stärken.',
+    intro2: 'Wir wollen Menschen in Krisenregionen langfristig unterstützen und hier bei uns auf ihre Lage aufmerksam machen.',
     transparency: {
       title: 'Transparenz',
-      description: 'Wir arbeiten offen und nachvollziehbar: jeder Euro zählt und wird verantwortungsvoll eingesetzt.'
+      description: 'Wir arbeiten offen und nachvollziehbar und setzen jeden Euro sorgfältig ein.'
     },
     sustainability: {
       title: 'Nachhaltigkeit',
-      description: 'Unsere Projekte sind auf langfristige Wirkung ausgelegt und fördern die Selbstständigkeit der Menschen.'
+      description: 'Wir planen unsere Projekte so, dass sie lange wirken und den Menschen helfen, selbstständig zu werden.'
     },
     tolerance: {
       title: 'Toleranz & Respekt',
@@ -172,14 +172,14 @@ export default {
       badge: 'Jetzt aktiv',
       location: 'Goma, Demokratische Republik Kongo',
       title: 'Nothilfe für geflüchtete Kinder in Goma: Nahrung & Kleidung',
-      intro: 'In den Flüchtlingslagern rund um Goma leiden tausende Kinder unter extremer Not. Mit unserem ersten Projekt sichern wir das Überleben: Wir finanzieren nahrhafte Lebensmittel und schützende Kleidung direkt vor Ort. Jeder Euro hilft.',
+      intro: 'In den Flüchtlingslagern rund um Goma leben tausende Kinder in extremer Not. Mit unserem ersten Projekt finanzieren wir nahrhafte Lebensmittel und schützende Kleidung, eingekauft direkt vor Ort. Jeder Euro hilft.',
       problem: {
         title: 'Das Problem',
         text: 'Die humanitäre Lage in und um Goma im Osten der Demokratischen Republik Kongo ist katastrophal. Durch anhaltende Konflikte wurden hunderttausende Familien vertrieben. In den provisorischen Lagern leiden besonders die Kinder unter schwerer Mangelernährung, fehlender medizinischer Versorgung und unzureichender Bekleidung.'
       },
       who: {
         title: 'Wem wir helfen',
-        text: 'Unser Projekt richtet sich gezielt an geflüchtete und vertriebene Kinder in den Camps rund um Goma. Wir stellen sicher, dass sie mindestens eine nahrhafte Mahlzeit am Tag erhalten und durch saubere, feste Kleidung vor Krankheiten und Witterung geschützt sind.'
+        text: 'Unser Projekt richtet sich an geflüchtete und vertriebene Kinder in den Camps rund um Goma. Wir stellen sicher, dass sie mindestens eine nahrhafte Mahlzeit am Tag erhalten und durch saubere, feste Kleidung vor Krankheiten und Witterung geschützt sind.'
       },
       approach: {
         title: 'Unser Vorgehen',
@@ -209,7 +209,7 @@ export default {
     badge: 'Unser Team',
     title: 'Das Team von',
     titleHighlight: 'Tumaini Jipya e.V.',
-    description: 'Engagierte Menschen, die gemeinsam für eine bessere Zukunft arbeiten',
+    description: 'Wer den Verein führt und wie er organisiert ist',
     board: {
       badge: 'Gemäß § 8 der Vereinssatzung',
       title: 'Der Vorstand',
@@ -241,14 +241,14 @@ export default {
       }
     },
     joinTeam: 'Werden Sie Teil unseres Teams',
-    joinDescription: 'Wir suchen engagierte Menschen, die mit uns gemeinsam Gutes bewirken möchten.',
+    joinDescription: 'Wir suchen Menschen, die mit anpacken möchten.',
     becomeMember: 'Jetzt Mitglied werden'
   },
   membership: {
     badge: 'Werden Sie Teil der Gemeinschaft',
     title: 'Mitgliedschaft bei',
     titleHighlight: 'Tumaini Jipya e.V.',
-    description: 'Unterstützen Sie unsere Mission und werden Sie Teil einer Bewegung für positive Veränderung',
+    description: 'Als Mitglied tragen Sie unsere Arbeit mit.',
     types: {
       title: 'Arten der Mitgliedschaft',
       description: 'Wählen Sie die Form der Mitgliedschaft, die am besten zu Ihnen passt',
@@ -276,7 +276,7 @@ export default {
     },
     process: {
       title: 'Mitglied werden',
-      description: 'In vier einfachen Schritten zur Mitgliedschaft',
+      description: 'In vier Schritten zur Mitgliedschaft',
       step1: {
         title: 'Antrag stellen',
         description: 'Schriftlicher Aufnahmeantrag an den Vorstand'
@@ -305,13 +305,13 @@ export default {
     badge: 'Ihre Unterstützung zählt',
     title: 'Spenden für',
     titleHighlight: 'Tumaini Jipya e.V.',
-    description: 'Ihre Spende macht einen echten Unterschied im Leben der Menschen',
+    description: 'Ihre Spende hilft geflüchteten Kindern in Goma und unseren nächsten Projekten.',
     methods: {
       title: 'Jetzt spenden',
-      description: 'Wählen Sie Ihre bevorzugte Zahlungsmethode: sicher, einfach und direkt.',
+      description: 'Zurzeit nehmen wir Spenden über betterplace.org an. PayPal folgt bald.',
       betterplace: {
         title: 'Über betterplace.org spenden',
-        description: 'Deutschlands führende Spendenplattform für gemeinnützige Organisationen, transparent und kostenfrei.',
+        description: 'Eine Spendenplattform für gemeinnützige Organisationen, für Sie kostenfrei.',
         button: 'Jetzt bei betterplace.org spenden',
         badge: 'Jetzt aktiv',
         comingSoon: 'Bald verfügbar'
@@ -329,8 +329,8 @@ export default {
       text: 'Tumaini Jipya e.V. ist vom Finanzamt Duisburg-Süd als gemeinnützig anerkannt (Steuernummer: 109/5841/1420). Sie erhalten Ihre Spendenbescheinigung direkt von betterplace (betterplace.org gGmbH).'
     },
     impact: {
-      title: 'Ihre Spende bewirkt Großes',
-      description: 'Jeder Beitrag hilft uns, unsere Mission zu erfüllen',
+      title: 'Wofür wir Ihre Spende einsetzen',
+      description: 'Das Geld fließt in diese drei Bereiche.',
       humanitarian: 'Nahrung, Kleidung und medizinische Versorgung für Bedürftige',
       climate: 'Nachhaltige Projekte für eine grünere Zukunft',
       education: 'Bildungsprojekte und Sprachförderung für Kinder'
@@ -343,8 +343,8 @@ export default {
   },
   contact: {
     badge: 'Kontakt',
-    title: 'Wir freuen uns von Ihnen zu hören',
-    description: 'Haben Sie Fragen, Anregungen oder möchten Sie mit uns zusammenarbeiten? Zögern Sie nicht, uns zu kontaktieren.',
+    title: 'Wir freuen uns, von Ihnen zu hören',
+    description: 'Haben Sie Fragen, Anregungen oder möchten Sie mit uns zusammenarbeiten? Schreiben Sie uns.',
     form: {
       name: 'Name',
       email: 'E-Mail',
@@ -354,7 +354,7 @@ export default {
       privacy: 'Ich habe die Datenschutzerklärung zur Kenntnis genommen und stimme der Verarbeitung meiner Daten zu.',
       send: 'Nachricht senden',
       sending: 'Wird gesendet...',
-      success: 'Vielen Dank! Ihre Nachricht wurde erfolgreich gesendet. Wir melden uns bald bei Ihnen.',
+      success: 'Vielen Dank, Ihre Nachricht ist angekommen. Wir melden uns bald bei Ihnen.',
       subjects: {
         select: 'Bitte wählen...',
         donation: 'Spende',
