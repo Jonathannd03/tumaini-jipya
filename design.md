@@ -31,6 +31,7 @@ The spacing scale, the type scale (`--text-display`, `--text-display-s`, `--text
 - Shared Vue: `UiPageHero`, `UiContentSection` (backgrounds white, tinted, dark), `UiSectionHeader` (split head block), `UiCtaBanner` (a close under a 2px ink rule).
 
 ## Rules every page keeps
+- A word never breaks across two lines, in any language, at any width. No `hyphens: auto`. The large sizes (`--text-display-s`, `--text-section`) cap at 7.5vw so the longest German words fit a 320px phone. Hyphenated compounds in copy use a non-breaking hyphen (U+2011: E‑Mail, Duisburg‑Süd); "Tumaini Jipya e.V.", "§ 8", "Art. 13" and "4.600 €" use non-breaking spaces. Grids with long headings stay one or two columns until the column can hold them (mission areas three across only from lg, membership steps two by two).
 - No eyebrows: no pill or small label above a heading. No uppercase or tracked labels. No icon tiles, no gradients, no cards inside cards, no hover lifts, no blur circles.
 - Headings one weight and one colour: never a highlighted word.
 - Teal means open, active or join (a tag, a link, the join button, focus); never a teal field or teal running text.

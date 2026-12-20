@@ -6,7 +6,7 @@
 /* Hallmark · finish-review: subagent · 8 findings · 6 resolved (project well closes on its content, section gaps tightened, footer statement at title size, teal for links and the join button, projects goal well full width, about gap closed) · 2 to the owner (generic heads, the reworded hero line) · gap: Spenden back in the phone header, Gemeinnützig anerkannt back under the hero actions */
 /* Hallmark · dropped the hero pill and the second trust line · 54 names the pill; "Gemeinnützig anerkannt" stays under the hero actions, "Transparente Mittelverwendung" is the about page's Transparenz value */
 /* Hallmark · answered F4 · two filled buttons with two jobs: amber only ever means give (Spenden), teal means join or send; never both filled in one group */
-/* Hallmark · dismissed 79 · /projects: the Banner hero is short by design; the project split starts at y 420 and fills the 1440x900 fold (checked on the screenshot) */
+/* Hallmark · dismissed 79 · inner pages (projects, team, membership, donate, datenschutz): the Banner hero is short by design and the first section starts right under it, filling the 1440x900 fold (checked on the screenshots) */
 /* Hallmark · dismissed 77 · the render tier counts Nuxt's page root (main > div) as one section; the homepage has eight: hero, project, areas, goals, story, news, close, footer */
 /* Hallmark · reworded the hero subline to one sentence · 58 names a 32-word lede */
 @import url("./tokens.css");

@@ -56,7 +56,6 @@ const fullTitle = computed(() => (props.highlightedText ? `${props.title} ${prop
   max-width: 16ch;
   font-size: var(--text-display-s);
   text-wrap: balance;
-  hyphens: auto;
 }
 
 @media (max-width: 60rem) {

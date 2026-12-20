@@ -15,11 +15,11 @@ export default {
     openMenu: 'Menü öffnen',
     closeMenu: 'Menü schließen',
     mainNavigation: 'Hauptnavigation',
-    footerNavigation: 'Footer-Navigation'
+    footerNavigation: 'Footer‑Navigation'
   },
   home: {
     seo: {
-      title: 'Tumaini Jipya e.V. | Neue Hoffnung für Menschen in Krisenregionen',
+      title: 'Tumaini Jipya e.V. | Neue Hoffnung für Menschen in Krisenregionen',
       description: 'Tumaini Jipya ist ein gemeinnütziger Verein aus Duisburg. Wir leisten humanitäre Hilfe und fördern Klimaschutz und Bildung für Menschen in Krisenregionen weltweit. Jetzt spenden oder Mitglied werden.'
     },
     hero: {
@@ -82,7 +82,7 @@ export default {
     badge: 'Gemeinsam für eine bessere Zukunft',
     title: 'Neue Hoffnung',
     titleHighlight: 'schaffen',
-    description: 'Tumaini Jipya e.V. setzt sich ein für humanitäre Hilfe, Klimaschutz und Bildungsförderung in Krisenregionen weltweit.',
+    description: 'Tumaini Jipya e.V. setzt sich ein für humanitäre Hilfe, Klimaschutz und Bildungsförderung in Krisenregionen weltweit.',
     discoverProjects: 'Unsere Projekte entdecken',
     supportNow: 'Jetzt unterstützen',
     trustIndicator1: 'Gemeinnützig anerkannt',
@@ -124,7 +124,7 @@ export default {
     datenschutz: 'Datenschutz',
     allRightsReserved: 'Alle Rechte vorbehalten',
     nonprofitRecognized: 'Gemeinnützig anerkannt',
-    missionSummary: 'Tumaini Jipya e.V. ist ein gemeinnütziger Verein aus Duisburg für humanitäre Hilfe, Klimaschutz und Bildung in Krisenregionen.',
+    missionSummary: 'Tumaini Jipya e.V. ist ein gemeinnütziger Verein aus Duisburg für humanitäre Hilfe, Klimaschutz und Bildung in Krisenregionen.',
     followUs: 'Folgen Sie uns',
     vereinsregister: {
       title: 'Vereinsregister',
@@ -188,7 +188,7 @@ export default {
         step3: 'Lückenlose Dokumentation jeder Verteilung gemäß den Vorgaben des deutschen Gemeinnützigkeitsrechts.'
       },
       goalLabel: 'Spendenziel',
-      goal: '4.600 €',
+      goal: '4.600 €',
       donateButton: 'Jetzt bei betterplace.org spenden',
       moreInfo: 'Mehr auf betterplace.org'
     },
@@ -201,28 +201,28 @@ export default {
       description: 'Pflanzung von 1000 Bäumen und Installation von Solaranlagen in lokalen Gemeinden.'
     },
     emergencyAid: {
-      title: 'Notfall-Hilfspaket',
+      title: 'Notfall‑Hilfspaket',
       description: 'Verteilung von Nahrungsmitteln, Kleidung und Medikamenten an bedürftige Familien.'
     }
   },
   team: {
     badge: 'Unser Team',
     title: 'Das Team von',
-    titleHighlight: 'Tumaini Jipya e.V.',
+    titleHighlight: 'Tumaini Jipya e.V.',
     description: 'Wer den Verein führt und wie er organisiert ist',
     board: {
-      badge: 'Gemäß § 8 der Vereinssatzung',
+      badge: 'Gemäß § 8 der Vereinssatzung',
       title: 'Der Vorstand',
       description: 'Der Vorstand führt die laufenden Geschäfte des Vereins und vertritt ihn nach außen',
       chair: 'Vorsitzende/r',
       viceChair: 'Stellvertreter/in',
       treasurer: 'Schatzmeister/in',
-      representativeAccording: 'Vertretungsberechtigt gemäß § 26 BGB',
+      representativeAccording: 'Vertretungsberechtigt gemäß § 26 BGB',
       treasuryManagement: 'Verwaltung des Vereinsvermögens',
       termInfo: {
         title: 'Amtszeit und Aufgaben',
         description: 'Die Amtszeit des Vorstands beträgt drei Jahre, eine Wiederwahl ist zulässig. Der Vorstand führt die laufenden Geschäfte des Vereins, verwaltet das Vereinsvermögen und beruft die Mitgliederversammlung ein.',
-        statute: 'Gemäß § 8 Absatz 2 und 3 der Vereinssatzung'
+        statute: 'Gemäß § 8 Absatz 2 und 3 der Vereinssatzung'
       }
     },
     assembly: {
@@ -247,7 +247,7 @@ export default {
   membership: {
     badge: 'Werden Sie Teil der Gemeinschaft',
     title: 'Mitgliedschaft bei',
-    titleHighlight: 'Tumaini Jipya e.V.',
+    titleHighlight: 'Tumaini Jipya e.V.',
     description: 'Als Mitglied tragen Sie unsere Arbeit mit.',
     types: {
       title: 'Arten der Mitgliedschaft',
@@ -298,13 +298,13 @@ export default {
       title: 'Haben Sie Fragen?',
       description: 'Kontaktieren Sie uns für weitere Informationen zur Mitgliedschaft',
       contactUs: 'Kontakt aufnehmen',
-      sendEmail: 'E-Mail senden'
+      sendEmail: 'E‑Mail senden'
     }
   },
   donate: {
     badge: 'Ihre Unterstützung zählt',
     title: 'Spenden für',
-    titleHighlight: 'Tumaini Jipya e.V.',
+    titleHighlight: 'Tumaini Jipya e.V.',
     description: 'Ihre Spende hilft geflüchteten Kindern in Goma und unseren nächsten Projekten.',
     methods: {
       title: 'Jetzt spenden',
@@ -318,7 +318,7 @@ export default {
       },
       paypal: {
         title: 'Über PayPal spenden',
-        description: 'Schnell und bequem mit Ihrem PayPal-Konto oder per Kreditkarte.',
+        description: 'Schnell und bequem mit Ihrem PayPal‑Konto oder per Kreditkarte.',
         button: 'Mit PayPal spenden',
         badge: 'Schnell & einfach',
         comingSoon: 'Bald verfügbar'
@@ -326,7 +326,7 @@ export default {
     },
     taxNotice: {
       title: 'Ihre Spende ist steuerlich absetzbar',
-      text: 'Tumaini Jipya e.V. ist vom Finanzamt Duisburg-Süd als gemeinnützig anerkannt (Steuernummer: 109/5841/1420). Sie erhalten Ihre Spendenbescheinigung direkt von betterplace (betterplace.org gGmbH).'
+      text: 'Tumaini Jipya e.V. ist vom Finanzamt Duisburg‑Süd als gemeinnützig anerkannt (Steuernummer: 109/5841/1420). Sie erhalten Ihre Spendenbescheinigung direkt von betterplace (betterplace.org gGmbH).'
     },
     impact: {
       title: 'Wofür wir Ihre Spende einsetzen',
@@ -347,7 +347,7 @@ export default {
     description: 'Haben Sie Fragen, Anregungen oder möchten Sie mit uns zusammenarbeiten? Schreiben Sie uns.',
     form: {
       name: 'Name',
-      email: 'E-Mail',
+      email: 'E‑Mail',
       phone: 'Telefon (optional)',
       subject: 'Betreff',
       message: 'Nachricht',
@@ -366,11 +366,11 @@ export default {
       }
     },
     info: {
-      email: 'E-Mail',
+      email: 'E‑Mail',
       phone: 'Telefon',
       address: 'Adresse',
       emailResponse: 'Wir antworten innerhalb von 24 Stunden',
-      phoneHours: 'Mo-Fr: 9:00 - 17:00 Uhr',
+      phoneHours: 'Mo‑Fr: 9:00 - 17:00 Uhr',
       visitByAppointment: 'Besuchen Sie uns nach Vereinbarung'
     },
     social: 'Folgen Sie uns'
@@ -378,7 +378,7 @@ export default {
   impressum: {
     badge: 'Rechtliche Informationen',
     title: 'Impressum',
-    description: 'Angaben gemäß § 5 TMG',
+    description: 'Angaben gemäß § 5 TMG',
     organization: {
       title: 'Verein',
       description: 'Angaben zur Organisation',
@@ -389,11 +389,11 @@ export default {
       court: 'Registergericht',
       number: 'Registernummer',
       nonprofit: 'Gemeinnützigkeit',
-      nonprofitDetail: 'Als gemeinnützig anerkannt gemäß Bestätigung des Finanzamts Duisburg-Süd (Steuernummer: 109/5841/1420)'
+      nonprofitDetail: 'Als gemeinnützig anerkannt gemäß Bestätigung des Finanzamts Duisburg‑Süd (Steuernummer: 109/5841/1420)'
     },
     board: {
       title: 'Vertretungsberechtigter Vorstand',
-      description: 'Gemäß § 26 BGB',
+      description: 'Gemäß § 26 BGB',
       chair: 'Vorsitzende/r',
       viceChair: 'Stellvertretende/r Vorsitzende/r',
       treasurer: 'Schatzmeister/in'
@@ -402,7 +402,7 @@ export default {
       title: 'Kontakt',
       description: 'So erreichen Sie uns',
       phone: 'Telefon',
-      email: 'E-Mail',
+      email: 'E‑Mail',
       website: 'Website'
     },
     disclaimer: {
@@ -422,8 +422,8 @@ export default {
       }
     },
     euDispute: {
-      title: 'EU-Streitschlichtung',
-      description: 'Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:',
+      title: 'EU‑Streitschlichtung',
+      description: 'Die Europäische Kommission stellt eine Plattform zur Online‑Streitbeilegung (OS) bereit:',
       notParticipating: 'Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.'
     },
     backToHome: 'Zurück zur Startseite'
@@ -431,18 +431,18 @@ export default {
   datenschutz: {
     badge: 'Rechtliche Informationen',
     title: 'Datenschutzerklärung',
-    description: 'Informationen zur Verarbeitung Ihrer personenbezogenen Daten gemäß Art. 13 DSGVO',
+    description: 'Informationen zur Verarbeitung Ihrer personenbezogenen Daten gemäß Art. 13 DSGVO',
     responsible: {
       title: 'Verantwortlicher',
-      text: 'Verantwortlich für die Datenverarbeitung auf dieser Website ist der Vorstand des Tumaini Jipya e.V. Sie erreichen uns per E-Mail oder postalisch unter der im Impressum angegebenen Adresse.'
+      text: 'Verantwortlich für die Datenverarbeitung auf dieser Website ist der Vorstand des Tumaini Jipya e.V. Sie erreichen uns per E‑Mail oder postalisch unter der im Impressum angegebenen Adresse.'
     },
     hosting: {
       title: 'Hosting',
-      text: 'Diese Website wird bei Vercel Inc. gehostet. Beim Aufruf der Seiten werden technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite) in Server-Logfiles verarbeitet. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO zur Sicherstellung eines störungsfreien Betriebs.'
+      text: 'Diese Website wird bei Vercel Inc. gehostet. Beim Aufruf der Seiten werden technisch notwendige Daten (z. B. IP‑Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite) in Server‑Logfiles verarbeitet. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO zur Sicherstellung eines störungsfreien Betriebs.'
     },
     contactForm: {
       title: 'Kontaktformular',
-      text: 'Wenn Sie uns über das Kontaktformular kontaktieren, verarbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail-Adresse, ggf. Telefonnummer, Betreff und Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage. Der Versand erfolgt über den Dienstleister Resend. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO. Ihre Daten werden gelöscht, sobald sie für die Bearbeitung nicht mehr erforderlich sind.'
+      text: 'Wenn Sie uns über das Kontaktformular kontaktieren, verarbeiten wir die von Ihnen angegebenen Daten (Name, E‑Mail‑Adresse, ggf. Telefonnummer, Betreff und Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage. Der Versand erfolgt über den Dienstleister Resend. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO. Ihre Daten werden gelöscht, sobald sie für die Bearbeitung nicht mehr erforderlich sind.'
     },
     cookies: {
       title: 'Cookies',
@@ -450,7 +450,7 @@ export default {
     },
     rights: {
       title: 'Ihre Rechte',
-      text: 'Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten sowie ein Widerspruchsrecht und das Recht auf Datenübertragbarkeit. Außerdem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.'
+      text: 'Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten sowie ein Widerspruchsrecht und das Recht auf Datenübertragbarkeit. Außerdem haben Sie das Recht, sich bei einer Datenschutz‑Aufsichtsbehörde zu beschweren.'
     },
     questions: 'Bei Fragen zum Datenschutz erreichen Sie uns unter'
   },

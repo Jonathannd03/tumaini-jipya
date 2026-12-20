@@ -19,16 +19,16 @@ export default {
   },
   home: {
     seo: {
-      title: 'Tumaini Jipya e.V. | New hope for people in crisis regions',
-      description: 'Tumaini Jipya is a non-profit association from Duisburg. We provide humanitarian aid and support climate protection and education for people in crisis regions worldwide. Donate or become a member today.'
+      title: 'Tumaini Jipya e.V. | New hope for people in crisis regions',
+      description: 'Tumaini Jipya is a non‑profit association from Duisburg. We provide humanitarian aid and support climate protection and education for people in crisis regions worldwide. Donate or become a member today.'
     },
     hero: {
       badge: 'From Germany. For people in crisis regions.',
       title: 'Together, we create new hope.',
-      subline: 'A non-profit from Duisburg: aid, climate protection and education for people in crisis regions.',
+      subline: 'A non‑profit from Duisburg: aid, climate protection and education for people in crisis regions.',
       donateNow: 'Donate now',
       becomeMember: 'Become a member',
-      trust1: 'Recognized non-profit',
+      trust1: 'Recognized non‑profit',
       trust2: 'Transparent use of funds'
     },
     stats: {
@@ -75,21 +75,21 @@ export default {
       description: 'Your donation or membership supports our projects in crisis regions and our work in Duisburg.',
       donate: 'Donate now',
       membership: 'Become a member',
-      footnote: 'Recognized non-profit. Donations are tax-deductible.'
+      footnote: 'Recognized non‑profit. Donations are tax‑deductible.'
     }
   },
   hero: {
     badge: 'Together for a better future',
     title: 'Creating New',
     titleHighlight: 'Hope',
-    description: 'Tumaini Jipya e.V. is committed to humanitarian aid, climate protection, and education in crisis regions worldwide.',
+    description: 'Tumaini Jipya e.V. is committed to humanitarian aid, climate protection, and education in crisis regions worldwide.',
     discoverProjects: 'Discover our projects',
     supportNow: 'Support now',
-    trustIndicator1: 'Recognized non-profit',
+    trustIndicator1: 'Recognized non‑profit',
     trustIndicator2: 'Transparent use of funds'
   },
   mission: {
-    badge: 'Recognized non-profit',
+    badge: 'Recognized non‑profit',
     title: 'Our',
     titleHighlight: 'Mission',
     description: 'According to our statutes, we pursue exclusively charitable purposes within the meaning of the tax code.',
@@ -99,7 +99,7 @@ export default {
     },
     climate: {
       title: 'Climate Protection',
-      description: 'Promoting climate-friendly projects and supporting local initiatives for a sustainable future.'
+      description: 'Promoting climate‑friendly projects and supporting local initiatives for a sustainable future.'
     },
     education: {
       title: 'Education Support',
@@ -123,8 +123,8 @@ export default {
     impressum: 'Imprint',
     datenschutz: 'Privacy Policy',
     allRightsReserved: 'All rights reserved',
-    nonprofitRecognized: 'Recognized non-profit',
-    missionSummary: 'Tumaini Jipya e.V. is a non-profit association from Duisburg working on humanitarian aid, climate protection and education in crisis regions.',
+    nonprofitRecognized: 'Recognized non‑profit',
+    missionSummary: 'Tumaini Jipya e.V. is a non‑profit association from Duisburg working on humanitarian aid, climate protection and education in crisis regions.',
     followUs: 'Follow us',
     vereinsregister: {
       title: 'Register of Associations',
@@ -136,7 +136,7 @@ export default {
     badge: 'About Us',
     title: 'Together for a',
     titleHighlight: 'better future',
-    intro1: 'Tumaini Jipya means "New Hope" in Swahili. We are a non-profit organization based in Duisburg, dedicated to humanitarian aid, climate protection, and education.',
+    intro1: 'Tumaini Jipya means "New Hope" in Swahili. We are a non‑profit organization based in Duisburg, dedicated to humanitarian aid, climate protection, and education.',
     intro2: 'We want to support people in crisis regions for the long term and draw attention to their situation here at home.',
     transparency: {
       title: 'Transparency',
@@ -144,7 +144,7 @@ export default {
     },
     sustainability: {
       title: 'Sustainability',
-      description: 'We plan our projects to last and to help people become self-reliant.'
+      description: 'We plan our projects to last and to help people become self‑reliant.'
     },
     tolerance: {
       title: 'Tolerance & Respect',
@@ -185,7 +185,7 @@ export default {
         title: 'Our Approach',
         step1: 'Local procurement of staple foods (rice, beans, maize flour) and clothing on site, saving logistics costs and strengthening the local economy.',
         step2: 'Direct distribution without intermediaries through trusted local partners in the camps.',
-        step3: 'Complete documentation of every distribution in compliance with German non-profit law requirements.'
+        step3: 'Complete documentation of every distribution in compliance with German non‑profit law requirements.'
       },
       goalLabel: 'Fundraising goal',
       goal: '€4,600',
@@ -208,21 +208,21 @@ export default {
   team: {
     badge: 'Our Team',
     title: 'The Team of',
-    titleHighlight: 'Tumaini Jipya e.V.',
+    titleHighlight: 'Tumaini Jipya e.V.',
     description: 'Who runs the association and how it is organised',
     board: {
-      badge: 'According to § 8 of the association\'s statutes',
+      badge: 'According to § 8 of the association\'s statutes',
       title: 'The Board',
       description: 'The board manages the ongoing business of the association and represents it externally',
       chair: 'Chairperson',
       viceChair: 'Vice Chair',
       treasurer: 'Treasurer',
-      representativeAccording: 'Authorized representative according to § 26 BGB',
+      representativeAccording: 'Authorized representative according to § 26 BGB',
       treasuryManagement: 'Management of association assets',
       termInfo: {
         title: 'Term of Office and Duties',
-        description: 'The term of office of the board is three years, re-election is permitted. The board manages the ongoing business of the association, administers the association\'s assets, and convenes the general assembly.',
-        statute: 'According to § 8 paragraphs 2 and 3 of the association\'s statutes'
+        description: 'The term of office of the board is three years, re‑election is permitted. The board manages the ongoing business of the association, administers the association\'s assets, and convenes the general assembly.',
+        statute: 'According to § 8 paragraphs 2 and 3 of the association\'s statutes'
       }
     },
     assembly: {
@@ -237,7 +237,7 @@ export default {
         title: 'Voting Procedure',
         description: 'Majority rules',
         simpleMajority: 'Simple majority for regular resolutions',
-        twoThirdsMajority: 'Two-thirds majority for statute amendments'
+        twoThirdsMajority: 'Two‑thirds majority for statute amendments'
       }
     },
     joinTeam: 'Join our team',
@@ -247,7 +247,7 @@ export default {
   membership: {
     badge: 'Become part of the community',
     title: 'Membership at',
-    titleHighlight: 'Tumaini Jipya e.V.',
+    titleHighlight: 'Tumaini Jipya e.V.',
     description: 'As a member, you help carry our work.',
     types: {
       title: 'Types of Membership',
@@ -287,7 +287,7 @@ export default {
       },
       step3: {
         title: 'Probation Period',
-        description: 'Six-month probation period without contribution obligation'
+        description: 'Six‑month probation period without contribution obligation'
       },
       step4: {
         title: 'Full Membership',
@@ -304,14 +304,14 @@ export default {
   donate: {
     badge: 'Your support counts',
     title: 'Donate to',
-    titleHighlight: 'Tumaini Jipya e.V.',
+    titleHighlight: 'Tumaini Jipya e.V.',
     description: 'Your donation helps refugee children in Goma and our next projects.',
     methods: {
       title: 'Donate now',
       description: 'We currently accept donations through betterplace.org. PayPal is coming soon.',
       betterplace: {
         title: 'Donate via betterplace.org',
-        description: 'A donation platform for non-profit organisations, free of charge for you.',
+        description: 'A donation platform for non‑profit organisations, free of charge for you.',
         button: 'Donate on betterplace.org',
         badge: 'Now live',
         comingSoon: 'Coming soon'
@@ -325,8 +325,8 @@ export default {
       }
     },
     taxNotice: {
-      title: 'Your donation is tax-deductible',
-      text: 'Tumaini Jipya e.V. has been officially recognised as a non-profit organisation by Finanzamt Duisburg-Süd (tax number: 109/5841/1420). You will receive your donation receipt directly from betterplace (betterplace.org gGmbH).'
+      title: 'Your donation is tax‑deductible',
+      text: 'Tumaini Jipya e.V. has been officially recognised as a non-profit organisation by Finanzamt Duisburg‑Süd (tax number: 109/5841/1420). You will receive your donation receipt directly from betterplace (betterplace.org gGmbH).'
     },
     impact: {
       title: 'Where your donation goes',
@@ -370,7 +370,7 @@ export default {
       phone: 'Phone',
       address: 'Address',
       emailResponse: 'We respond within 24 hours',
-      phoneHours: 'Mon-Fri: 9:00 AM - 5:00 PM',
+      phoneHours: 'Mon‑Fri: 9:00 AM - 5:00 PM',
       visitByAppointment: 'Visit us by appointment'
     },
     social: 'Follow us'
@@ -378,7 +378,7 @@ export default {
   impressum: {
     badge: 'Legal information',
     title: 'Imprint',
-    description: 'Information according to § 5 TMG',
+    description: 'Information according to § 5 TMG',
     organization: {
       title: 'Association',
       description: 'Organization details',
@@ -388,12 +388,12 @@ export default {
       registrationDetail: 'Registered in the association register',
       court: 'Registration court',
       number: 'Registration number',
-      nonprofit: 'Non-profit status',
-      nonprofitDetail: 'Recognised as non-profit by Finanzamt Duisburg-Süd (tax number: 109/5841/1420)'
+      nonprofit: 'Non‑profit status',
+      nonprofitDetail: 'Recognised as non‑profit by Finanzamt Duisburg‑Süd (tax number: 109/5841/1420)'
     },
     board: {
       title: 'Authorized Board',
-      description: 'According to § 26 BGB',
+      description: 'According to § 26 BGB',
       chair: 'Chairperson',
       viceChair: 'Vice Chairperson',
       treasurer: 'Treasurer'
@@ -414,7 +414,7 @@ export default {
       },
       links: {
         title: 'Liability for links',
-        text: 'Our website contains links to external third-party websites over whose content we have no influence. Therefore, we cannot accept any liability for this external content.'
+        text: 'Our website contains links to external third‑party websites over whose content we have no influence. Therefore, we cannot accept any liability for this external content.'
       },
       copyright: {
         title: 'Copyright',
@@ -431,18 +431,18 @@ export default {
   datenschutz: {
     badge: 'Legal Information',
     title: 'Privacy Policy',
-    description: 'Information about the processing of your personal data in accordance with Art. 13 GDPR',
+    description: 'Information about the processing of your personal data in accordance with Art. 13 GDPR',
     responsible: {
       title: 'Controller',
-      text: 'The board of Tumaini Jipya e.V. is responsible for data processing on this website. You can reach us by email or by post at the address given in the imprint.'
+      text: 'The board of Tumaini Jipya e.V. is responsible for data processing on this website. You can reach us by email or by post at the address given in the imprint.'
     },
     hosting: {
       title: 'Hosting',
-      text: 'This website is hosted by Vercel Inc. When you visit our pages, technically necessary data (e.g. IP address, date and time of access, page visited) is processed in server log files. This processing is based on Art. 6 (1) (f) GDPR to ensure reliable operation of the site.'
+      text: 'This website is hosted by Vercel Inc. When you visit our pages, technically necessary data (e.g. IP address, date and time of access, page visited) is processed in server log files. This processing is based on Art. 6 (1) (f) GDPR to ensure reliable operation of the site.'
     },
     contactForm: {
       title: 'Contact Form',
-      text: 'If you contact us via the contact form, we process the data you provide (name, email address, phone number if given, subject, and message) solely to handle your enquiry. Messages are sent via the service provider Resend. The legal basis is Art. 6 (1) (b) or (f) GDPR. Your data is deleted as soon as it is no longer required to process your enquiry.'
+      text: 'If you contact us via the contact form, we process the data you provide (name, email address, phone number if given, subject, and message) solely to handle your enquiry. Messages are sent via the service provider Resend. The legal basis is Art. 6 (1) (b) or (f) GDPR. Your data is deleted as soon as it is no longer required to process your enquiry.'
     },
     cookies: {
       title: 'Cookies',

@@ -31,14 +31,14 @@
       </div>
     </section>
 
-    <!-- How to join: four steps across, each a numeral over a hairline -->
+    <!-- How to join: four steps, two by two (four across is too narrow for "Vorstandsentscheidung"), each a numeral over a hairline -->
     <UiContentSection background="tinted">
       <UiSectionHeader
         :title="$t('membership.process.title')"
         :description="$t('membership.process.description')"
       />
 
-      <ol class="steps grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+      <ol class="steps grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2">
         <li v-for="step in steps" :key="step" class="step">
           <h3>{{ $t(`membership.process.${step}.title`) }}</h3>
           <p class="mt-3 text-ink-2">{{ $t(`membership.process.${step}.description`) }}</p>

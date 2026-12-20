@@ -20,7 +20,7 @@
         <div class="doc-part grid-12">
           <p class="doc-part__text col-span-12 lg:col-span-7 lg:col-start-6">
             {{ $t('datenschutz.questions') }}
-            <a :href="`mailto:${CONTACT_INFO.email}`" class="link break-all">{{ CONTACT_INFO.email }}</a>
+            <a :href="`mailto:${CONTACT_INFO.email}`" class="link whitespace-nowrap">{{ CONTACT_INFO.email }}</a>
           </p>
         </div>
       </div>

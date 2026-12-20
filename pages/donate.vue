@@ -75,7 +75,7 @@
         :description="$t('donate.impact.description')"
       />
 
-      <ul class="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-3">
+      <ul class="grid grid-cols-1 gap-x-8 gap-y-12 lg:grid-cols-3">
         <li v-for="area in areas" :key="area.key" class="area">
           <h3 class="area__title">{{ $t(`mission.${area.key}.title`) }}</h3>
           <p class="mt-4 text-ink-2">{{ $t(`donate.impact.${area.key}`) }}</p>

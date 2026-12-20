@@ -19,7 +19,7 @@ export default {
   },
   home: {
     seo: {
-      title: 'Tumaini Jipya e.V. | Un nouvel espoir pour les personnes dans les régions en crise',
+      title: 'Tumaini Jipya e.V. | Un nouvel espoir pour les personnes dans les régions en crise',
       description: 'Tumaini Jipya est une association à but non lucratif de Duisbourg. Nous apportons une aide humanitaire et soutenons la protection du climat et l\'éducation pour les personnes dans les régions en crise du monde entier. Faites un don ou devenez membre.'
     },
     hero: {
@@ -67,7 +67,7 @@ export default {
     },
     contactStrip: {
       title: 'Restons en contact',
-      description: 'Des questions sur nos projets ou envie d\'aider ? Écrivez-nous.',
+      description: 'Des questions sur nos projets ou envie d\'aider ? Écrivez‑nous.',
       cta: 'Nous contacter'
     },
     finalCta: {
@@ -82,7 +82,7 @@ export default {
     badge: 'Ensemble pour un avenir meilleur',
     title: 'Créer un nouvel',
     titleHighlight: 'Espoir',
-    description: 'Tumaini Jipya e.V. s\'engage pour l\'aide humanitaire, la protection du climat et l\'éducation dans les régions en crise du monde entier.',
+    description: 'Tumaini Jipya e.V. s\'engage pour l\'aide humanitaire, la protection du climat et l\'éducation dans les régions en crise du monde entier.',
     discoverProjects: 'Découvrir nos projets',
     supportNow: 'Soutenir maintenant',
     trustIndicator1: 'Reconnu d\'utilité publique',
@@ -124,8 +124,8 @@ export default {
     datenschutz: 'Politique de confidentialité',
     allRightsReserved: 'Tous droits réservés',
     nonprofitRecognized: 'Reconnu d\'utilité publique',
-    missionSummary: 'Tumaini Jipya e.V. est une association à but non lucratif de Duisbourg engagée pour l\'aide humanitaire, la protection du climat et l\'éducation dans les régions en crise.',
-    followUs: 'Suivez-nous',
+    missionSummary: 'Tumaini Jipya e.V. est une association à but non lucratif de Duisbourg engagée pour l\'aide humanitaire, la protection du climat et l\'éducation dans les régions en crise.',
+    followUs: 'Suivez‑nous',
     vereinsregister: {
       title: 'Registre des associations',
       court: 'Tribunal d\'enregistrement',
@@ -165,8 +165,8 @@ export default {
     details: 'Détails',
     viewAll: 'Voir tous les projets',
     comingSoon: 'Bientôt disponible',
-    interestedText: 'Intéressé par nos projets ? Contactez-nous pour plus d\'informations.',
-    contactUs: 'Contactez-nous',
+    interestedText: 'Intéressé par nos projets ? Contactez‑nous pour plus d\'informations.',
+    contactUs: 'Contactez‑nous',
     plannedTitle: 'Autres projets en préparation',
     activeProject: {
       badge: 'Maintenant actif',
@@ -208,21 +208,21 @@ export default {
   team: {
     badge: 'Notre équipe',
     title: 'L\'équipe de',
-    titleHighlight: 'Tumaini Jipya e.V.',
+    titleHighlight: 'Tumaini Jipya e.V.',
     description: 'Qui dirige l\'association et comment elle est organisée',
     board: {
-      badge: 'Conformément au § 8 des statuts de l\'association',
+      badge: 'Conformément au § 8 des statuts de l\'association',
       title: 'Le conseil d\'administration',
       description: 'Le conseil d\'administration gère les affaires courantes de l\'association et la représente à l\'extérieur',
       chair: 'Président(e)',
-      viceChair: 'Vice-président(e)',
+      viceChair: 'Vice‑président(e)',
       treasurer: 'Trésorier(ère)',
-      representativeAccording: 'Représentant autorisé selon le § 26 BGB',
+      representativeAccording: 'Représentant autorisé selon le § 26 BGB',
       treasuryManagement: 'Gestion des actifs de l\'association',
       termInfo: {
         title: 'Mandat et missions',
         description: 'Le mandat du conseil d\'administration est de trois ans, la réélection est autorisée. Le conseil d\'administration gère les affaires courantes de l\'association, administre les actifs de l\'association et convoque l\'assemblée générale.',
-        statute: 'Conformément au § 8 paragraphes 2 et 3 des statuts de l\'association'
+        statute: 'Conformément au § 8 paragraphes 2 et 3 des statuts de l\'association'
       }
     },
     assembly: {
@@ -247,7 +247,7 @@ export default {
   membership: {
     badge: 'Rejoignez la communauté',
     title: 'Adhésion à',
-    titleHighlight: 'Tumaini Jipya e.V.',
+    titleHighlight: 'Tumaini Jipya e.V.',
     description: 'En devenant membre, vous portez notre travail avec nous.',
     types: {
       title: 'Types d\'adhésion',
@@ -296,15 +296,15 @@ export default {
     },
     questions: {
       title: 'Des questions ?',
-      description: 'Contactez-nous pour plus d\'informations sur l\'adhésion',
+      description: 'Contactez‑nous pour plus d\'informations sur l\'adhésion',
       contactUs: 'Nous contacter',
-      sendEmail: 'Envoyer un e-mail'
+      sendEmail: 'Envoyer un e‑mail'
     }
   },
   donate: {
     badge: 'Votre soutien compte',
     title: 'Faire un don à',
-    titleHighlight: 'Tumaini Jipya e.V.',
+    titleHighlight: 'Tumaini Jipya e.V.',
     description: 'Votre don aide les enfants réfugiés de Goma et nos prochains projets.',
     methods: {
       title: 'Faire un don maintenant',
@@ -326,7 +326,7 @@ export default {
     },
     taxNotice: {
       title: 'Votre don est déductible des impôts',
-      text: 'Tumaini Jipya e.V. a été officiellement reconnu comme organisation à but non lucratif par le Finanzamt Duisburg-Süd (numéro fiscal : 109/5841/1420). Vous recevrez votre reçu de don directement de betterplace (betterplace.org gGmbH).'
+      text: 'Tumaini Jipya e.V. a été officiellement reconnu comme organisation à but non lucratif par le Finanzamt Duisburg‑Süd (numéro fiscal : 109/5841/1420). Vous recevrez votre reçu de don directement de betterplace (betterplace.org gGmbH).'
     },
     impact: {
       title: 'À quoi sert votre don',
@@ -344,10 +344,10 @@ export default {
   contact: {
     badge: 'Contact',
     title: 'Nous serons heureux de vous lire',
-    description: 'Vous avez des questions, des suggestions ou souhaitez travailler avec nous ? Écrivez-nous.',
+    description: 'Vous avez des questions, des suggestions ou souhaitez travailler avec nous ? Écrivez‑nous.',
     form: {
       name: 'Nom',
-      email: 'E-mail',
+      email: 'E‑mail',
       phone: 'Téléphone (facultatif)',
       subject: 'Objet',
       message: 'Message',
@@ -366,19 +366,19 @@ export default {
       }
     },
     info: {
-      email: 'E-mail',
+      email: 'E‑mail',
       phone: 'Téléphone',
       address: 'Adresse',
       emailResponse: 'Nous répondons dans les 24 heures',
-      phoneHours: 'Lun-Ven : 9h00 - 17h00',
-      visitByAppointment: 'Rendez-nous visite sur rendez-vous'
+      phoneHours: 'Lun‑Ven : 9h00 - 17h00',
+      visitByAppointment: 'Rendez‑nous visite sur rendez‑vous'
     },
-    social: 'Suivez-nous'
+    social: 'Suivez‑nous'
   },
   impressum: {
     badge: 'Informations légales',
     title: 'Mentions légales',
-    description: 'Informations conformément au § 5 TMG',
+    description: 'Informations conformément au § 5 TMG',
     organization: {
       title: 'Association',
       description: 'Détails de l\'organisation',
@@ -389,24 +389,24 @@ export default {
       court: 'Tribunal d\'enregistrement',
       number: 'Numéro d\'enregistrement',
       nonprofit: 'Statut à but non lucratif',
-      nonprofitDetail: 'Reconnu comme organisation à but non lucratif par le Finanzamt Duisburg-Süd (numéro fiscal : 109/5841/1420)'
+      nonprofitDetail: 'Reconnu comme organisation à but non lucratif par le Finanzamt Duisburg‑Süd (numéro fiscal : 109/5841/1420)'
     },
     board: {
       title: 'Conseil d\'administration autorisé',
-      description: 'Conformément au § 26 BGB',
+      description: 'Conformément au § 26 BGB',
       chair: 'Président(e)',
-      viceChair: 'Vice-président(e)',
+      viceChair: 'Vice‑président(e)',
       treasurer: 'Trésorier(ère)'
     },
     contact: {
       title: 'Contact',
       description: 'Comment nous joindre',
       phone: 'Téléphone',
-      email: 'E-mail',
+      email: 'E‑mail',
       website: 'Site web'
     },
     disclaimer: {
-      title: 'Clause de non-responsabilité',
+      title: 'Clause de non‑responsabilité',
       description: 'Responsabilité du contenu et des liens',
       content: {
         title: 'Responsabilité du contenu',
@@ -434,7 +434,7 @@ export default {
     description: 'Informations sur le traitement de vos données personnelles conformément à l\'art. 13 du RGPD',
     responsible: {
       title: 'Responsable du traitement',
-      text: 'Le conseil d\'administration de Tumaini Jipya e.V. est responsable du traitement des données sur ce site. Vous pouvez nous joindre par e-mail ou par courrier à l\'adresse indiquée dans les mentions légales.'
+      text: 'Le conseil d\'administration de Tumaini Jipya e.V. est responsable du traitement des données sur ce site. Vous pouvez nous joindre par e‑mail ou par courrier à l\'adresse indiquée dans les mentions légales.'
     },
     hosting: {
       title: 'Hébergement',
@@ -442,7 +442,7 @@ export default {
     },
     contactForm: {
       title: 'Formulaire de contact',
-      text: 'Si vous nous contactez via le formulaire de contact, nous traitons les données que vous fournissez (nom, adresse e-mail, numéro de téléphone le cas échéant, objet et message) uniquement pour traiter votre demande. L\'envoi est effectué via le prestataire Resend. La base juridique est l\'art. 6, par. 1, point b) ou f) du RGPD. Vos données sont supprimées dès qu\'elles ne sont plus nécessaires au traitement de votre demande.'
+      text: 'Si vous nous contactez via le formulaire de contact, nous traitons les données que vous fournissez (nom, adresse e‑mail, numéro de téléphone le cas échéant, objet et message) uniquement pour traiter votre demande. L\'envoi est effectué via le prestataire Resend. La base juridique est l\'art. 6, par. 1, point b) ou f) du RGPD. Vos données sont supprimées dès qu\'elles ne sont plus nécessaires au traitement de votre demande.'
     },
     cookies: {
       title: 'Cookies',
