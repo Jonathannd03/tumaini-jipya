@@ -1,44 +1,29 @@
 <template>
-  <div
-    class="group bg-white rounded-2xl p-6 sm:p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:-translate-y-2"
-    :class="[borderColor ? `hover:border-${borderColor}-200` : 'hover:border-teal-200']"
-  >
-    <!-- Icon -->
-    <div
-      class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl flex items-center justify-center mb-5 sm:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg bg-gradient-to-br"
-      :class="gradient"
-    >
+  <!-- A flat feature block under a hairline: an optional line icon, the title,
+       the text. The colour props are kept for callers and no longer drawn. -->
+  <div class="feature">
+    <div v-if="iconPath || $slots.icon" class="feature__icon">
       <slot name="icon">
-        <svg class="w-7 h-7 sm:w-8 sm:h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
           <path :d="iconPath" />
         </svg>
       </slot>
     </div>
 
-    <!-- Title -->
-    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3 sm:mb-4">
+    <h3 class="feature__title">
       <slot name="title">{{ title }}</slot>
     </h3>
 
-    <!-- Description -->
-    <p class="text-sm sm:text-base text-gray-600 leading-relaxed" :class="{ 'mb-5 sm:mb-6': hasLink }">
+    <p class="mt-3 text-ink-2">
       <slot>{{ description }}</slot>
     </p>
 
-    <!-- Link -->
-    <div v-if="hasLink" class="mt-5 sm:mt-6 flex items-center font-semibold text-sm group-hover:gap-2 transition-all" :class="`text-${linkColor || 'teal'}-600`">
-      <span>{{ linkText || 'Mehr erfahren' }}</span>
-      <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-      </svg>
-    </div>
+    <p v-if="hasLink" class="feature__more mt-5">{{ linkText || 'Mehr erfahren' }}</p>
   </div>
 </template>
 
 <script setup>
-import { computed } from 'vue';
-
-const props = defineProps({
+defineProps({
   title: {
     type: String,
     default: ''
@@ -47,14 +32,16 @@ const props = defineProps({
     type: String,
     default: ''
   },
+  // Kept for callers; no longer drawn
   gradient: {
     type: String,
-    default: 'from-teal-500 to-emerald-600'
+    default: ''
   },
   iconPath: {
     type: String,
     default: ''
   },
+  // Kept for callers; no longer drawn
   borderColor: {
     type: String,
     default: ''
@@ -63,9 +50,10 @@ const props = defineProps({
     type: String,
     default: 'Mehr erfahren'
   },
+  // Kept for callers; no longer drawn
   linkColor: {
     type: String,
-    default: 'teal'
+    default: ''
   },
   hasLink: {
     type: Boolean,
@@ -73,3 +61,40 @@ const props = defineProps({
   }
 });
 </script>
+
+<style scoped>
+.feature {
+  padding-top: var(--space-lg);
+  border-top: var(--rule-hair) solid var(--color-rule-strong);
+}
+
+.feature__icon {
+  margin-bottom: var(--space-md);
+  color: var(--color-ink-2);
+}
+
+.feature__title {
+  font-size: var(--text-title);
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+/* Links passed into the slots keep the system's ring and press */
+.feature :slotted(a:focus-visible) {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.feature :slotted(a:active) {
+  color: var(--color-teal-deep);
+}
+
+.feature__more {
+  color: var(--color-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--color-rule);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.22em;
+}
+</style>

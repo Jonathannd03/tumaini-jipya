@@ -8,8 +8,8 @@ export default defineNuxtConfig({
   // Fonts are downloaded at build time and self-hosted (GDPR: no request to Google at runtime)
   googleFonts: {
     families: {
-      Outfit: [500, 600, 700, 800],
-      Inter: [400, 500, 600, 700],
+      Outfit: [600],
+      Inter: [400, 600],
     },
     display: "swap",
     download: true,

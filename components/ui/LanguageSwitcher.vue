@@ -1,69 +1,55 @@
 <template>
-  <div class="relative" ref="dropdownRef">
-    <!-- Mobile: Simple flag button that cycles through languages -->
+  <div ref="dropdownRef" class="relative">
+    <!-- Mobile: one button that cycles through the languages -->
     <button
+      type="button"
+      class="lang-button inline-flex md:hidden"
+      :aria-label="`Language: ${currentLanguage.name}`"
       @click="cycleMobile"
-      class="md:hidden flex items-center justify-center w-9 h-9 rounded-lg border border-gray-300 hover:border-teal-600 transition-colors duration-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-500"
-      :aria-label="`Current language: ${currentLanguage.name}`"
     >
-      <span class="text-xl">{{ currentLanguage.flag }}</span>
+      <span class="whitespace-nowrap">{{ currentLanguage.code.toUpperCase() }}</span>
     </button>
 
-    <!-- Desktop: Full dropdown -->
+    <!-- Desktop: dropdown -->
     <button
-      @click="toggleDropdown"
-      class="hidden md:flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-300 hover:border-teal-600 transition-colors duration-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-500"
+      type="button"
+      class="lang-button hidden gap-1.5 md:inline-flex"
       :aria-expanded="isOpen"
       aria-haspopup="true"
+      :aria-label="`Language: ${currentLanguage.name}`"
+      @click="toggleDropdown"
     >
-      <span class="text-2xl">{{ currentLanguage.flag }}</span>
-      <span class="text-sm font-medium text-gray-700">{{ currentLanguage.code.toUpperCase() }}</span>
+      <span>{{ currentLanguage.code.toUpperCase() }}</span>
       <svg
-        class="w-4 h-4 text-gray-500 transition-transform duration-200"
-        :class="{ 'rotate-180': isOpen }"
+        class="chevron h-4 w-4"
+        :class="{ 'is-open': isOpen }"
         fill="none"
         stroke="currentColor"
+        stroke-width="1.75"
         viewBox="0 0 24 24"
+        aria-hidden="true"
       >
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
       </svg>
     </button>
 
-    <Transition
-      enter-active-class="transition ease-out duration-100"
-      enter-from-class="transform opacity-0 scale-95"
-      enter-to-class="transform opacity-100 scale-100"
-      leave-active-class="transition ease-in duration-75"
-      leave-from-class="transform opacity-100 scale-100"
-      leave-to-class="transform opacity-0 scale-95"
-    >
+    <Transition name="menu">
       <div
         v-if="isOpen"
-        class="absolute right-0 mt-2 w-48 rounded-lg shadow-lg bg-white ring-1 ring-black ring-opacity-5 z-50"
+        class="lang-menu absolute right-0 z-dropdown mt-2 w-44"
       >
-        <div class="py-1" role="menu" aria-orientation="vertical">
+        <div role="menu" aria-orientation="vertical">
           <button
             v-for="lang in languages"
             :key="lang.code"
-            @click="switchLanguage(lang.code)"
-            class="flex items-center gap-3 w-full px-4 py-2 text-sm text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition-colors duration-150"
-            :class="{ 'bg-teal-50 text-teal-600 font-medium': locale === lang.code }"
+            type="button"
+            class="lang-item"
+            :aria-current="locale === lang.code ? 'true' : undefined"
             role="menuitem"
+            @click="switchLanguage(lang.code)"
           >
-            <span class="text-2xl">{{ lang.flag }}</span>
-            <span>{{ lang.name }}</span>
-            <svg
-              v-if="locale === lang.code"
-              class="ml-auto w-5 h-5 text-teal-600"
-              fill="currentColor"
-              viewBox="0 0 20 20"
-            >
-              <path
-                fill-rule="evenodd"
-                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                clip-rule="evenodd"
-              />
-            </svg>
+            <span class="whitespace-nowrap">{{ lang.name }}</span>
+            <span class="text-xs text-muted">{{ lang.code.toUpperCase() }}</span>
           </button>
         </div>
       </div>
@@ -79,9 +65,9 @@ const isOpen = ref(false);
 const dropdownRef = ref(null);
 
 const languages = [
-  { code: 'de', name: 'Deutsch', flag: '🇩🇪' },
-  { code: 'en', name: 'English', flag: '🇬🇧' },
-  { code: 'fr', name: 'Français', flag: '🇫🇷' }
+  { code: 'de', name: 'Deutsch' },
+  { code: 'en', name: 'English' },
+  { code: 'fr', name: 'Français' }
 ];
 
 const currentLanguage = computed(() => {
@@ -118,3 +104,98 @@ onUnmounted(() => {
   document.removeEventListener('click', handleClickOutside);
 });
 </script>
+
+<style scoped>
+.lang-button {
+  white-space: nowrap;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 var(--space-sm);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-input);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  transition: border-color var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+}
+
+.lang-button:hover {
+  border-color: var(--color-muted);
+}
+
+.lang-button:active {
+  background: var(--color-paper-2);
+}
+
+.lang-button:focus-visible,
+.lang-item:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.chevron {
+  transition: transform var(--dur-short) var(--ease-out);
+}
+
+.chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.lang-menu {
+  padding: var(--space-2xs);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-input);
+  background: var(--color-paper);
+  box-shadow: var(--shadow-card);
+}
+
+.lang-item {
+  display: flex;
+  white-space: nowrap;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 0 var(--space-sm);
+  border-radius: calc(var(--radius-input) - 4px);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  text-align: left;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+
+.lang-item:hover {
+  background: var(--color-paper-2);
+}
+
+.lang-item[aria-current="true"] {
+  font-weight: 600;
+  background: var(--color-teal-soft);
+  color: var(--color-teal-soft-ink);
+}
+
+.menu-enter-active {
+  transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
+}
+
+.menu-leave-active {
+  transition: opacity 120ms var(--ease-in), transform 120ms var(--ease-in);
+}
+
+.menu-enter-from,
+.menu-leave-to {
+  opacity: 0;
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron,
+  .menu-enter-active,
+  .menu-leave-active {
+    transition: none;
+  }
+}
+</style>

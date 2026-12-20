@@ -1,111 +1,330 @@
-/* assets/css/tailwind.css */
+/* Hallmark · shape: Marquee Hero (/), Ledger pages (inner) · genre: editorial · theme: brand · redesign: full · draw: 874f17 (Letter swapped: the words are kept, a letter would rewrite them)
+ * paper: oklch(98.6% 0.006 185) · accent: oklch(83% 0.155 80) amber, teal oklch(47% 0.088 186) as the brand signal · display: Outfit 600 · body: Inter 400/600 · hero: Split (/, the photo framed at its own size), Banner (inner) · nav: edge-aligned (swap: the site has no search) · footer: statement · signature: the hero's own seedling photograph, framed beside the headline at a size the file can hold; the project photograph stays with the project
+ * axes: light/geometric-sans/chromatic-teal · posture: full palette (ink for text, teal for links, states and focus, amber only on the donate action) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: P, the copy is kept as found; the argument comes from leading with the first project's photograph and the 4.600 € goal instead of a slogan */
+/* Hallmark · hero-review: fix · 5 findings · 3 resolved (caption ties the photo to Goma, teal link and ledger rule on the ledge, header Spenden demoted to quiet), 2 to the owner (headline is generic: kept words; logo file has wide padding) */
+/* Hallmark · finish-review: subagent · 8 findings · 6 resolved (project well closes on its content, section gaps tightened, footer statement at title size, teal for links and the join button, projects goal well full width, about gap closed) · 2 to the owner (generic heads, the reworded hero line) · gap: Spenden back in the phone header, Gemeinnützig anerkannt back under the hero actions */
+/* Hallmark · dropped the hero pill and the second trust line · 54 names the pill; "Gemeinnützig anerkannt" stays under the hero actions, "Transparente Mittelverwendung" is the about page's Transparenz value */
+/* Hallmark · answered F4 · two filled buttons with two jobs: amber only ever means give (Spenden), teal means join or send; never both filled in one group */
+/* Hallmark · dismissed 79 · inner pages (projects, team, membership, donate, datenschutz): the Banner hero is short by design and the first section starts right under it, filling the 1440x900 fold (checked on the screenshots) */
+/* Hallmark · dismissed 77 · the render tier counts Nuxt's page root (main > div) as one section; the homepage has eight: hero, project, areas, goals, story, news, close, footer */
+/* Hallmark · reworded the hero subline to one sentence · 58 names a 32-word lede */
+@import url("./tokens.css");
+@import url("./base.css");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* Preflight is off; this is the little of it base.css does not already do. */
 @layer base {
   html {
     scroll-behavior: smooth;
   }
 
-  body {
-    @apply font-sans text-gray-800 antialiased;
+  ul,
+  ol {
+    margin: 0;
+    padding: 0;
   }
 
-  h1,
-  h2,
-  h3,
+  ul[class],
+  ol[class] {
+    list-style: none;
+  }
+
+  figure,
+  blockquote,
+  dl,
+  dd {
+    margin: 0;
+  }
+
   h4,
   h5,
   h6 {
-    @apply font-heading;
+    margin: 0;
+    font-size: inherit;
+    font-weight: 600;
   }
 
-  /* Visible focus for keyboard users (WCAG 2.4.7) */
-  :focus-visible {
-    @apply outline-none ring-2 ring-primary-600 ring-offset-2;
+  button {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: inherit;
+    cursor: pointer;
   }
 
-  ::selection {
-    @apply bg-primary-100 text-primary-900;
+  hr {
+    border: 0;
+    border-top: var(--rule-hair) solid var(--color-rule);
+    margin: 0;
+  }
+
+  b,
+  strong {
+    font-weight: 600;
   }
 
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
     }
-
-    *,
-    *::before,
-    *::after {
-      animation-duration: 0.01ms !important;
-      animation-iteration-count: 1 !important;
-      transition-duration: 0.01ms !important;
-    }
   }
 }
 
 @layer components {
-  /* Skip-to-content link: visually hidden until focused */
+  /* Skip-to-content link: off-screen until focused */
   .skip-link {
-    @apply sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-primary-700 focus:px-4 focus:py-3 focus:font-semibold focus:text-white;
+    position: absolute;
+    left: var(--space-md);
+    top: calc(-1 * var(--space-3xl));
+    z-index: var(--z-toast);
+    padding: var(--space-xs) var(--space-md);
+    border-radius: var(--radius-input);
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-weight: 600;
   }
 
-  .glass-effect {
-    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  .skip-link:focus-visible {
+    top: var(--space-md);
   }
 
-  .hover-lift {
-    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl;
+  /* Buttons: amber is for giving, ink for joining, the quiet one for the rest. */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    min-height: 48px;
+    padding: 0 var(--space-lg);
+    border: var(--rule-hair) solid var(--color-teal);
+    border-radius: var(--radius-input);
+    background: var(--color-teal);
+    color: var(--color-paper);
+    font-family: var(--font-body);
+    font-size: var(--text-md);
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
   }
 
-  .card-hover {
-    @apply bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1;
-  }
-}
-
-@layer utilities {
-  /* Scroll reveal (driven by useScrollReveal composable) */
-  .reveal {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  .btn:hover {
+    background: var(--color-teal-deep);
+    border-color: var(--color-teal-deep);
   }
 
-  .reveal.is-revealed {
-    opacity: 1;
+  .btn:active {
+    transform: translateY(1px);
+  }
+
+  .btn:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  .btn:disabled,
+  .btn[aria-disabled="true"] {
+    opacity: 0.55;
+    cursor: not-allowed;
     transform: none;
   }
 
-  .animate-float {
-    animation: float 6s ease-in-out infinite;
+  .btn[aria-busy="true"] {
+    cursor: progress;
   }
 
-  .slide-in {
-    animation: slideIn 0.6s ease-out;
-  }
-}
-
-@keyframes float {
-
-  0%,
-  100% {
-    transform: translateY(0px);
+  .btn--give {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-accent-ink);
   }
 
-  50% {
-    transform: translateY(-20px);
-  }
-}
-
-@keyframes slideIn {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
+  .btn--give:hover {
+    background: var(--color-accent-hover);
+    border-color: var(--color-accent-hover);
   }
 
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  .btn--quiet {
+    background: var(--color-paper);
+    border-color: var(--color-rule);
+    color: var(--color-ink);
+  }
+
+  .btn--quiet:hover {
+    background: var(--color-paper-2);
+    border-color: var(--color-muted);
+  }
+
+  .btn--sm {
+    min-height: 44px;
+    padding: 0 var(--space-md);
+    font-size: var(--text-sm);
+  }
+
+  /* A text link that reads as a link: ink, underlined, teal on hover. */
+  .link {
+    color: var(--color-teal);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--color-teal-soft);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.22em;
+    transition: text-decoration-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+  }
+
+  .link:hover {
+    color: var(--color-teal-deep);
+    text-decoration-color: currentColor;
+  }
+
+  .link:active {
+    color: var(--color-ink);
+  }
+
+  .link:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* A ruled list: an ink rule on top, hairlines between rows. */
+  .ruled {
+    border-top: var(--rule-hair) solid var(--color-rule-strong);
+  }
+
+  .ruled > * {
+    border-bottom: var(--rule-hair) solid var(--color-rule);
+  }
+
+  /* State tags: teal means open or active, the outline means not yet. */
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    min-height: 26px;
+    padding: 0 var(--space-sm);
+    border-radius: var(--radius-pill);
+    background: var(--color-paper-3);
+    color: var(--color-ink-2);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .tag--open {
+    background: var(--color-teal-soft);
+    color: var(--color-teal-soft-ink);
+  }
+
+  .tag--later {
+    background: transparent;
+    box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule);
+    color: var(--color-muted);
+  }
+
+  /* A photograph frame: radius, an inset keyline, no shadow. */
+  .photo {
+    margin: 0;
+    border-radius: var(--radius-card);
+  }
+
+  .photo > img {
+    outline: var(--rule-hair) solid color-mix(in oklab, var(--color-ink) 8%, transparent);
+    outline-offset: -1px;
+  }
+
+  /* A flat well: paper-2 with a hairline edge. */
+  .well {
+    background: var(--color-paper-2);
+    border: var(--rule-hair) solid var(--color-rule);
+    border-radius: var(--radius-card);
+  }
+
+  /* The section rhythm, three steps, mixed. */
+  .section {
+    padding-block: var(--section-gap);
+  }
+
+  .section--s {
+    padding-block: var(--section-gap-s);
+  }
+
+  .section--l {
+    padding-block: var(--section-gap-l);
+  }
+
+  /* The first section after an inner-page hero starts closer: the hero's
+     rule already parts them. */
+  .page-hero + .section,
+  .page-hero + .section--s,
+  .page-hero + .section--l {
+    padding-top: var(--space-3xl);
+  }
+
+  @media (max-width: 60rem) {
+    .page-hero + .section,
+    .page-hero + .section--s,
+    .page-hero + .section--l {
+      padding-top: var(--space-2xl);
+    }
+  }
+
+  /* Twelve-column grid inside the container. */
+  .grid-12 {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--gap-columns);
+  }
+
+  /* Form fields */
+  .field {
+    width: 100%;
+    min-height: 48px;
+    padding: var(--space-sm) var(--space-md);
+    border: var(--rule-hair) solid var(--color-muted);
+    border-radius: var(--radius-input);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-size: var(--text-md);
+    outline: 2px solid transparent;
+    outline-offset: -2px;
+    transition: border-color var(--dur-micro) var(--ease-out);
+  }
+
+  .field:hover {
+    border-color: var(--color-ink-2);
+  }
+
+  .field:focus-visible {
+    outline-color: var(--color-focus);
+  }
+
+  .field:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  .field[aria-invalid="true"] {
+    border-color: var(--color-error);
+  }
+
+  .field-label {
+    display: block;
+    margin-bottom: var(--space-xs);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+
+  .field-help {
+    min-height: 1lh;
+    margin-top: var(--space-2xs);
+    font-size: var(--text-sm);
+    color: var(--color-error);
   }
 }

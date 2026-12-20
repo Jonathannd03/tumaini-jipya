@@ -1,14 +1,15 @@
 <template>
-    <section :class="['py-12 md:py-20', background]">
-      <slot />
-    </section>
-  </template>
-  
-  <script setup>
-  defineProps({
-    background: {
-      type: String,
-      default: 'bg-white'
-    }
-  })
-  </script>
+  <section :class="['section', background]">
+    <slot />
+  </section>
+</template>
+
+<script setup>
+defineProps({
+  // A token class: bg-paper, bg-paper-2 or bg-ink text-on-ink
+  background: {
+    type: String,
+    default: 'bg-paper'
+  }
+})
+</script>
