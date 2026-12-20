@@ -44,6 +44,8 @@ export const useConstants = () => {
     name: 'Tumaini Jipya e.V.',
     fullName: 'Tumaini Jipya',
     logoPath: '/images/logo.png',
+    // 192px copy for the header and footer (the full logo.png is 1.4 MB)
+    logoSmallPath: '/images/logo-192.png',
     register: {
       court: 'Amtsgericht Duisburg',
       number: 'VR 6733'

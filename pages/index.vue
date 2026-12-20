@@ -1,13 +1,12 @@
 <template>
   <div>
     <HomeHero />
-    <HomeImpactStats />
-    <HomeMissionCards />
     <HomeProjectTeaser />
+    <HomeMissionCards />
+    <HomeImpactStats />
     <HomeStorySection />
     <HomeNewsTeaser />
-    <HomeContactStrip />
-    <UiContentSection background="white" padding="tight" class="pb-14 sm:pb-20">
+    <UiContentSection padding="tight">
       <UiCtaBanner
         :title="$t('home.finalCta.title')"
         :description="$t('home.finalCta.description')"
@@ -18,6 +17,7 @@
       >
         <template #footnote>{{ $t('home.finalCta.footnote') }}</template>
       </UiCtaBanner>
+      <HomeContactStrip />
     </UiContentSection>
   </div>
 </template>

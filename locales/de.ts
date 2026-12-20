@@ -25,7 +25,7 @@ export default {
     hero: {
       badge: 'Aus Deutschland. Für Menschen in Krisenregionen.',
       title: 'Gemeinsam schaffen wir neue Hoffnung.',
-      subline: 'Tumaini Jipya ist ein gemeinnütziger Verein aus Duisburg. Wir schaffen Hoffnung, wo sie am dringendsten gebraucht wird: mit humanitärer Hilfe, Klimaschutz und Bildung für Menschen in Krisenregionen weltweit.',
+      subline: 'Gemeinnütziger Verein aus Duisburg: Hilfe, Klimaschutz und Bildung für Menschen in Krisenregionen.',
       donateNow: 'Jetzt spenden',
       becomeMember: 'Mitglied werden',
       trust1: 'Gemeinnützig anerkannt',
@@ -75,7 +75,7 @@ export default {
       description: 'Mit Ihrer Spende oder Mitgliedschaft schaffen wir gemeinsam neue Hoffnung in Duisburg und in Krisenregionen weltweit.',
       donate: 'Jetzt spenden',
       membership: 'Mitglied werden',
-      footnote: 'Gemeinnützig anerkannt · Spenden sind steuerlich absetzbar'
+      footnote: 'Gemeinnützig anerkannt. Spenden sind steuerlich absetzbar.'
     }
   },
   hero: {
@@ -140,7 +140,7 @@ export default {
     intro2: 'Unser Ziel ist es, Menschen in Krisenregionen nachhaltig zu unterstützen und gleichzeitig das Bewusstsein für globale Herausforderungen zu stärken.',
     transparency: {
       title: 'Transparenz',
-      description: 'Wir arbeiten offen und nachvollziehbar - jeder Euro zählt und wird verantwortungsvoll eingesetzt.'
+      description: 'Wir arbeiten offen und nachvollziehbar: jeder Euro zählt und wird verantwortungsvoll eingesetzt.'
     },
     sustainability: {
       title: 'Nachhaltigkeit',

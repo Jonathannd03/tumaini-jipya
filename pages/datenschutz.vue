@@ -1,31 +1,30 @@
 <template>
   <div>
     <UiPageHero
-      :badge="$t('datenschutz.badge')"
       :title="$t('datenschutz.title')"
       :description="$t('datenschutz.description')"
     />
 
-    <UiContentSection>
-      <!-- TODO: Have this privacy policy reviewed by a legal professional before launch -->
-      <div class="mx-auto max-w-prose space-y-10">
-        <section v-for="section in sections" :key="section.key">
-          <h2 class="mb-3 text-xl font-bold text-gray-900 sm:text-2xl">
+    <!-- TODO: Have this privacy policy reviewed by a legal professional before launch -->
+    <div class="section--s">
+      <div class="container">
+        <section v-for="section in sections" :key="section.key" class="doc-part grid-12 gap-y-4">
+          <h2 class="doc-part__title col-span-12 lg:col-span-4">
             {{ $t(`datenschutz.${section.key}.title`) }}
           </h2>
-          <p class="leading-relaxed text-gray-600">
+          <p class="doc-part__text col-span-12 lg:col-span-7 lg:col-start-6">
             {{ $t(`datenschutz.${section.key}.text`) }}
           </p>
         </section>
 
-        <p class="border-t border-gray-100 pt-8 text-gray-600">
-          {{ $t('datenschutz.questions') }}
-          <a :href="`mailto:${CONTACT_INFO.email}`" class="font-semibold text-primary-700 underline-offset-2 hover:underline">
-            {{ CONTACT_INFO.email }}
-          </a>
-        </p>
+        <div class="doc-part grid-12">
+          <p class="doc-part__text col-span-12 lg:col-span-7 lg:col-start-6">
+            {{ $t('datenschutz.questions') }}
+            <a :href="`mailto:${CONTACT_INFO.email}`" class="link break-all">{{ CONTACT_INFO.email }}</a>
+          </p>
+        </div>
       </div>
-    </UiContentSection>
+    </div>
   </div>
 </template>
 
@@ -40,3 +39,40 @@ const sections = [
   { key: 'rights' }
 ];
 </script>
+
+<style scoped>
+.doc-part {
+  padding-block: var(--space-xl);
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+
+.doc-part:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.doc-part__title {
+  max-width: 20ch;
+  font-size: var(--text-title);
+  line-height: 1.2;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+/* The links keep the system's ring and press, stated here for the page */
+.doc-part a:focus-visible,
+.doc-end a:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.doc-part a:active {
+  color: var(--color-teal-deep);
+}
+
+.doc-part__text {
+  max-width: 68ch;
+  color: var(--color-ink-2);
+  line-height: 1.7;
+}
+</style>

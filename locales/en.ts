@@ -25,7 +25,7 @@ export default {
     hero: {
       badge: 'From Germany. For people in crisis regions.',
       title: 'Together, we create new hope.',
-      subline: 'Tumaini Jipya is a non-profit association from Duisburg. We create hope where it is needed most: through humanitarian aid, climate protection, and education for people in crisis regions worldwide.',
+      subline: 'A non-profit from Duisburg: aid, climate protection and education for people in crisis regions.',
       donateNow: 'Donate now',
       becomeMember: 'Become a member',
       trust1: 'Recognized non-profit',
@@ -75,7 +75,7 @@ export default {
       description: 'With your donation or membership, together we create new hope in Duisburg and in crisis regions worldwide.',
       donate: 'Donate now',
       membership: 'Become a member',
-      footnote: 'Recognized non-profit · Donations are tax-deductible'
+      footnote: 'Recognized non-profit. Donations are tax-deductible.'
     }
   },
   hero: {
@@ -140,7 +140,7 @@ export default {
     intro2: 'Our goal is to sustainably support people in crisis regions while raising awareness of global challenges.',
     transparency: {
       title: 'Transparency',
-      description: 'We work openly and transparently - every euro counts and is used responsibly.'
+      description: 'We work openly and transparently: every euro counts and is used responsibly.'
     },
     sustainability: {
       title: 'Sustainability',

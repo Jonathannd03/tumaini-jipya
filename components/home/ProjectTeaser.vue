@@ -1,63 +1,47 @@
 <template>
-  <UiContentSection background="white">
-    <UiSectionHeader
-      :badge="$t('home.project.badge')"
-      :title="$t('home.project.title')"
-      :description="$t('home.project.description')"
-    />
+  <UiContentSection>
+    <div class="grid-12 gap-y-12">
+      <div class="col-span-12 lg:col-span-7">
+        <h2 class="min-w-0 break-words">{{ $t('home.project.title') }}</h2>
+        <p class="lead mt-6 text-ink-2">{{ $t('home.project.description') }}</p>
 
-    <UiReveal>
-      <NuxtLink to="/projects" class="group grid gap-8 lg:grid-cols-2 lg:gap-16">
-        <!-- Image -->
-        <div class="overflow-hidden rounded-2xl shadow-md">
-          <img
-            src="/images/tumaini-jipya-projekt.jpg"
-            :alt="$t('projects.activeProject.title')"
-            class="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105 sm:h-96 lg:h-full"
-          />
-        </div>
-
-        <!-- Content -->
-        <div class="flex flex-col justify-center">
-          <div class="mb-3 flex flex-wrap items-center gap-3">
-            <span class="inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700">
-              <span class="h-1.5 w-1.5 rounded-full bg-green-500"></span>
-              {{ $t('projects.activeProject.badge') }}
-            </span>
-            <span class="flex items-center gap-1 text-sm text-gray-400">
-              <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-              </svg>
-              {{ $t('projects.activeProject.location') }}
-            </span>
-          </div>
-
-          <h3 class="mb-4 text-2xl font-bold text-gray-900 sm:text-3xl">
-            {{ $t('projects.activeProject.title') }}
-          </h3>
-
-          <p class="mb-8 text-base leading-relaxed text-gray-600">
-            {{ $t('projects.activeProject.intro') }}
-          </p>
-
-          <div class="mb-8 border-t border-gray-100 pt-6">
-            <p class="text-xs font-semibold uppercase tracking-wide text-gray-400">
-              {{ $t('projects.activeProject.goalLabel') }}
-            </p>
-            <p class="mt-1 text-2xl font-bold text-teal-600">
-              {{ $t('projects.activeProject.goal') }}
-            </p>
-          </div>
-
-          <span class="inline-flex items-center gap-2 font-semibold text-primary-700 transition-colors group-hover:text-primary-800">
+        <div class="mt-12 border-t border-rule pt-10">
+          <h3>{{ $t('projects.activeProject.title') }}</h3>
+          <p class="mt-4 text-ink-2">{{ $t('projects.activeProject.intro') }}</p>
+          <NuxtLink to="/projects" class="link mt-8 inline-flex min-h-[44px] items-center">
             {{ $t('home.project.viewDetails') }}
-            <svg class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-            </svg>
-          </span>
+          </NuxtLink>
         </div>
-      </NuxtLink>
-    </UiReveal>
+      </div>
+
+      <!-- The goal, set as the figure it is -->
+      <aside class="well col-span-12 flex flex-col gap-8 self-start p-8 sm:p-10 lg:col-span-4 lg:col-start-9" :aria-label="$t('projects.activeProject.goalLabel')">
+        <span class="tag tag--open self-start" role="status">{{ $t('projects.activeProject.badge') }}</span>
+        <div>
+          <p class="text-sm text-muted">{{ $t('projects.activeProject.goalLabel') }}</p>
+          <p class="goal mt-2">{{ $t('projects.activeProject.goal') }}</p>
+          <p class="mt-6 border-t border-rule pt-4 text-ink-2">{{ $t('projects.activeProject.location') }}</p>
+        </div>
+      </aside>
+    </div>
   </UiContentSection>
 </template>
+
+<style scoped>
+h2 {
+  overflow-wrap: break-word;
+  min-width: 0;
+  text-wrap: balance;
+}
+
+.goal {
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: var(--tracking-display);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+</style>

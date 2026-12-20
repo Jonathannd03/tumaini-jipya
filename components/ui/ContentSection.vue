@@ -1,6 +1,6 @@
 <template>
   <section :id="id || undefined" :class="[paddingClass, backgroundClass]">
-    <div class="container mx-auto px-4 sm:px-6">
+    <div class="container">
       <slot />
     </div>
   </section>
@@ -22,24 +22,26 @@ const props = defineProps({
   padding: {
     type: String,
     default: 'normal',
-    validator: (value) => ['normal', 'tight', 'none'].includes(value)
+    validator: (value) => ['normal', 'tight', 'loose', 'none'].includes(value)
   }
 });
 
+// The prop names are kept; the surfaces are the paper ladder now.
 const backgroundClass = computed(() => {
   const backgrounds = {
-    white: 'bg-white',
-    tinted: 'bg-primary-50/60',
-    sand: 'bg-accent-50/70',
-    dark: 'bg-gradient-to-br from-primary-800 via-primary-900 to-secondary-950 text-white'
+    white: 'bg-paper',
+    tinted: 'bg-paper-2',
+    sand: 'bg-paper-2',
+    dark: 'bg-ink text-on-ink'
   };
   return backgrounds[props.background];
 });
 
 const paddingClass = computed(() => {
   const paddings = {
-    normal: 'py-14 sm:py-20 lg:py-24',
-    tight: 'py-10 sm:py-12 lg:py-16',
+    normal: 'section',
+    tight: 'section--s',
+    loose: 'section--l',
     none: ''
   };
   return paddings[props.padding];

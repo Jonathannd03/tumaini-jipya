@@ -1,28 +1,25 @@
 <template>
-  <section ref="sectionRef" class="border-b border-primary-100 bg-primary-50/60">
-    <div class="container mx-auto px-4 py-10 sm:px-6 sm:py-14">
-      <div class="mb-8 text-center sm:mb-10">
-        <h2 class="mb-2 text-xl font-bold text-gray-900 sm:text-2xl">{{ $t('home.stats.title') }}</h2>
-        <p class="mx-auto max-w-xl text-sm text-gray-600 sm:text-base">{{ $t('home.stats.description') }}</p>
-      </div>
-
-      <dl class="grid grid-cols-2 gap-6 sm:gap-8 lg:grid-cols-4">
-        <div v-for="(stat, index) in stats" :key="stat.key" class="text-center">
-          <dd class="font-heading text-3xl font-bold text-primary-800 sm:text-4xl lg:text-5xl">
-            {{ formatNumber(displayValues[index]) }}
-          </dd>
-          <dt class="mt-1 text-sm font-medium text-gray-600 sm:mt-2 sm:text-base">
-            {{ $t(`home.stats.${stat.key}`) }}
-          </dt>
+  <section class="section--s bg-paper-2">
+    <div class="container">
+      <div class="grid-12 gap-y-10">
+        <div class="col-span-12 lg:col-span-4">
+          <h2>{{ $t('home.stats.title') }}</h2>
+          <p class="lead mt-6 text-ink-2">{{ $t('home.stats.description') }}</p>
         </div>
-      </dl>
+
+        <!-- Goals, not results: each row is a target for the first projects -->
+        <dl class="ruled col-span-12 lg:col-span-7 lg:col-start-6">
+          <div v-for="stat in stats" :key="stat.key" class="goal-row">
+            <dt class="lead text-ink-2">{{ $t(`home.stats.${stat.key}`) }}</dt>
+            <dd class="goal-row__figure">{{ formatNumber(stat.value) }}</dd>
+          </div>
+        </dl>
+      </div>
     </div>
   </section>
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue';
-
 const { locale } = useI18n();
 
 // Projected targets for the first projects, not achieved results.
@@ -34,40 +31,26 @@ const stats = [
   { key: 'volunteers', value: 25 }
 ];
 
-const sectionRef = ref(null);
-const displayValues = ref(stats.map(() => 0));
-
 const formatNumber = (value) => new Intl.NumberFormat(locale.value).format(value);
-
-const animate = () => {
-  const duration = 1600;
-  const start = performance.now();
-  const easeOut = (t) => 1 - Math.pow(1 - t, 3);
-
-  const tick = (now) => {
-    const progress = Math.min((now - start) / duration, 1);
-    displayValues.value = stats.map((stat) => Math.round(stat.value * easeOut(progress)));
-    if (progress < 1) requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
-};
-
-onMounted(() => {
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reducedMotion || !('IntersectionObserver' in window)) {
-    displayValues.value = stats.map((stat) => stat.value);
-    return;
-  }
-
-  const observer = new IntersectionObserver(
-    ([entry]) => {
-      if (entry.isIntersecting) {
-        animate();
-        observer.disconnect();
-      }
-    },
-    { threshold: 0.3 }
-  );
-  observer.observe(sectionRef.value);
-});
 </script>
+
+<style scoped>
+.goal-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: baseline;
+  gap: var(--gap-columns);
+  padding-block: var(--space-lg);
+}
+
+.goal-row__figure {
+  order: -1;
+  font-family: var(--font-display);
+  font-size: var(--text-section);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: var(--tracking-display);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink);
+}
+</style>

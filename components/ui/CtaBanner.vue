@@ -1,36 +1,39 @@
 <template>
-  <div class="rounded-2xl bg-gradient-to-br from-primary-700 via-primary-800 to-secondary-900 px-6 py-12 text-center text-white shadow-card sm:px-12 sm:py-16">
-    <div class="mx-auto max-w-2xl">
-      <h2 class="mb-4 text-2xl font-bold sm:text-3xl lg:text-4xl">
-        <slot name="title">{{ title }}</slot>
-      </h2>
+  <!-- A closing block under an ink rule: the heading on the left, the line,
+       the actions and any footnote on the right. No box, no gradient. -->
+  <div class="cta grid-12 gap-y-8">
+    <h2 class="col-span-12 lg:col-span-6">
+      <slot name="title">{{ title }}</slot>
+    </h2>
 
-      <p v-if="description || $slots.description" class="mb-8 text-base leading-relaxed text-white/90 sm:mb-10 sm:text-lg">
+    <div class="col-span-12 flex flex-col gap-8 lg:col-span-5 lg:col-start-8">
+      <p v-if="description || $slots.description" class="lead text-ink-2">
         <slot name="description">{{ description }}</slot>
       </p>
 
-      <div class="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+      <div class="flex flex-wrap gap-3">
         <slot name="actions">
           <NuxtLink
             v-if="primaryText"
             :to="primaryLink"
-            class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent-400 px-8 py-4 text-base font-semibold text-accent-950 shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-300 hover:shadow-xl sm:w-auto sm:text-lg"
+            class="btn"
+            :class="primaryLink.startsWith('/donate') ? 'btn--give' : ''"
           >
             {{ primaryText }}
           </NuxtLink>
           <NuxtLink
             v-if="secondaryText"
             :to="secondaryLink"
-            class="inline-flex w-full items-center justify-center gap-2 rounded-xl border-2 border-white/40 px-8 py-4 text-base font-semibold text-white transition-all duration-300 hover:bg-white/10 sm:w-auto sm:text-lg"
+            class="btn btn--quiet"
           >
             {{ secondaryText }}
           </NuxtLink>
         </slot>
       </div>
 
-      <div v-if="$slots.footnote" class="mt-8 text-sm text-white/75">
+      <p v-if="$slots.footnote" class="text-sm text-muted">
         <slot name="footnote" />
-      </div>
+      </p>
     </div>
   </div>
 </template>
@@ -63,3 +66,10 @@ defineProps({
   }
 });
 </script>
+
+<style scoped>
+.cta {
+  padding-top: var(--space-2xl);
+  border-top: 2px solid var(--color-rule-strong);
+}
+</style>
